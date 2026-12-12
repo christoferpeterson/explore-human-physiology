@@ -1,9 +1,9 @@
 import React from "react";
 import {Row,Col,Form,Button} from "react-bootstrap";
-import Physics from "../Physics";
+import Physics from "../Shared/Physics";
 import CellPresets from "../data/CellPresets";
 import Ions from "../data/Ions";
-import Chart from "../Chart";
+import Chart from "../Shared/Chart";
 import { StopFill, PlayFill, ArrowCounterclockwise } from 'react-bootstrap-icons';
 import MathJax from "react-mathjax";
 import RangeInput from '../Shared/RangeInput';
